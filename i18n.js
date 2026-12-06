@@ -48,7 +48,7 @@ const STRINGS = {
     catBoulangerie: 'Bakery',
     friendsTitle: 'Meet Miette & Gustave',
     friendsText:
-      'Miette is a little bread crumb with croissant cheeks and a pink beret. Her friend Gustave is half baguette, half Eiffel Tower, all moustache. Together they know every crust worth crossing Paris for.',
+      "Miette is a croissant with a pink beret, a striped scarf and a macaron in hand. Her friend Gustave is half baguette, half Eiffel Tower, never without his flag and his café latte. Together they know every crust worth crossing Paris for.",
     bakeTitle: 'Bake your own',
     bakeText: 'Croissant, baguette and macaron classes, plus pastry walking tours, from our partners GetYourGuide and Viator.',
     affiliate: 'Some of these are affiliate links: if you book, we may earn a small commission at no extra cost to you.',
@@ -131,7 +131,7 @@ const STRINGS = {
     catBoulangerie: 'Panadería',
     friendsTitle: 'Conoce a Miette y Gustave',
     friendsText:
-      'Miette es una miguita de pan con mofletes de croissant y boina rosa. Su amigo Gustave es mitad baguette, mitad Torre Eiffel, y todo bigote. Juntos conocen cada corteza por la que merece la pena cruzar París.',
+      "Miette es un croissant con boina rosa, bufanda de rayas y un macaron en la mano. Su amigo Gustave es mitad baguette, mitad Torre Eiffel, y nunca suelta su bandera ni su café latte. Juntos conocen cada corteza por la que merece la pena cruzar París.",
     bakeTitle: 'Hornea tú mismo',
     bakeText: 'Talleres de croissant, baguette y macarons, y rutas gastronómicas de pastelería, de nuestros socios GetYourGuide y Viator.',
     affiliate: 'Algunos son enlaces de afiliado: si reservas, podemos recibir una pequeña comisión sin coste extra para ti.',
@@ -214,7 +214,7 @@ const STRINGS = {
     catBoulangerie: 'Boulangerie',
     friendsTitle: 'Rencontrez Miette et Gustave',
     friendsText:
-      "Miette est une petite miette de pain aux joues de croissant et au béret rose. Son ami Gustave est mi-baguette, mi-tour Eiffel, et tout en moustache. À eux deux, ils connaissent toutes les croûtes qui valent la traversée de Paris.",
+      "Miette est un croissant à béret rose, écharpe rayée et macaron à la main. Son ami Gustave, moitié baguette, moitié tour Eiffel, ne quitte jamais son drapeau ni son café latte. À eux deux, ils connaissent toutes les croûtes qui valent la traversée de Paris.",
     bakeTitle: 'Faites-les vous-même',
     bakeText: 'Des cours de croissant, de baguette et de macaron, ainsi que des balades pâtissières, proposés par nos partenaires GetYourGuide et Viator.',
     affiliate: "Certains de ces liens sont des liens d'affiliation : si vous réservez, nous pouvons percevoir une petite commission, sans frais supplémentaires pour vous.",
@@ -297,7 +297,7 @@ const STRINGS = {
     catBoulangerie: 'Bäckerei',
     friendsTitle: 'Lerne Miette & Gustave kennen',
     friendsText:
-      'Miette ist ein kleines Brotkrümelchen mit Croissant-Bäckchen und rosa Baskenmütze. Ihr Freund Gustave ist halb Baguette, halb Eiffelturm und ganz Schnurrbart. Gemeinsam kennen sie jede Kruste, für die sich der Weg quer durch Paris lohnt.',
+      "Miette ist ein Croissant mit rosa Baskenmütze, gestreiftem Schal und einem Macaron in der Hand. Ihr Freund Gustave ist halb Baguette, halb Eiffelturm und nie ohne Fahne und Café Latte. Zusammen kennen sie jede Kruste, für die sich der Weg durch Paris lohnt.",
     bakeTitle: 'Back selbst',
     bakeText: 'Croissant-, Baguette- und Macaron-Kurse sowie Gebäck-Rundgänge von unseren Partnern GetYourGuide und Viator.',
     affiliate: 'Einige davon sind Affiliate-Links: Wenn du buchst, erhalten wir möglicherweise eine kleine Provision – ohne Mehrkosten für dich.',
@@ -380,7 +380,7 @@ const STRINGS = {
     catBoulangerie: 'Panetteria',
     friendsTitle: 'Conosci Miette e Gustave',
     friendsText:
-      "Miette è una piccola briciola di pane con le guance di croissant e un basco rosa. Il suo amico Gustave è metà baguette, metà Tour Eiffel e tutto baffi. Insieme conoscono ogni crosta per cui vale la pena attraversare Parigi.",
+      "Miette è un croissant con basco rosa, sciarpa a righe e un macaron in mano. Il suo amico Gustave è metà baguette e metà Torre Eiffel, sempre con la sua bandiera e il suo caffè latte. Insieme conoscono ogni crosta per cui vale la pena attraversare Parigi.",
     bakeTitle: 'Inforna tu stesso',
     bakeText: 'Corsi di croissant, baguette e macaron, più tour a piedi tra le pasticcerie, dei nostri partner GetYourGuide e Viator.',
     affiliate: "Alcuni di questi sono link di affiliazione: se prenoti, potremmo ricevere una piccola commissione, senza costi aggiuntivi per te.",
@@ -463,7 +463,7 @@ const STRINGS = {
     catBoulangerie: 'Padaria',
     friendsTitle: 'Conheça Miette e Gustave',
     friendsText:
-      'Miette é uma migalhinha de pão com bochechas de croissant e boina rosa. Seu amigo Gustave é metade baguete, metade Torre Eiffel e todo bigode. Juntos, eles conhecem cada casquinha pela qual vale a pena atravessar Paris.',
+      "Miette é um croissant de boina rosa, cachecol listrado e um macaron na mão. Seu amigo Gustave é metade baguete, metade Torre Eiffel, e nunca larga a bandeira nem o café latte. Juntos, conhecem cada casquinha que vale atravessar Paris.",
     bakeTitle: 'Asse o seu',
     bakeText: 'Aulas de croissant, baguete e macaron, além de passeios a pé por confeitarias, de nossos parceiros GetYourGuide e Viator.',
     affiliate: 'Alguns desses links são de afiliados: se você reservar, podemos receber uma pequena comissão, sem custo extra para você.',
@@ -546,7 +546,7 @@ const STRINGS = {
     catBoulangerie: '面包店',
     friendsTitle: '认识 Miette 和 Gustave',
     friendsText:
-      'Miette 是一粒小小的面包屑，长着可颂般的脸颊，戴着粉色贝雷帽。她的朋友 Gustave 一半是法棍，一半是埃菲尔铁塔，满脸都是胡子。他们俩知道巴黎每一块值得穿城而来的酥皮。',
+      "Miette 是一个戴粉色贝雷帽、围条纹围巾、手拿马卡龙的可颂。她的朋友 Gustave 一半是法棍，一半是埃菲尔铁塔，总是举着国旗、端着拿铁。他们一起知道巴黎每一块值得专程去尝的面包。",
     bakeTitle: '亲手烘焙',
     bakeText: '可颂、法棍和马卡龙课程，以及糕点漫步之旅，由我们的合作伙伴 GetYourGuide 和 Viator 提供。',
     affiliate: '其中一些是联盟链接：如果你预订，我们可能会获得一小笔佣金，你无需额外付费。',
@@ -629,7 +629,7 @@ const STRINGS = {
     catBoulangerie: 'ブーランジェリー',
     friendsTitle: 'Miette と Gustave を紹介します',
     friendsText:
-      'Miette は、クロワッサンのようなほっぺと、ピンクのベレー帽がトレードマークの小さなパンくず。友だちの Gustave は、半分バゲット、半分エッフェル塔で、とにかく口ひげがすごい。ふたりは、パリを横断してでも味わいたいクラストを、ぜんぶ知っています。',
+      "ミエットはピンクのベレー帽にストライプのマフラー、手にはマカロンを持ったクロワッサン。友だちのギュスターヴは半分バゲット、半分エッフェル塔で、旗とカフェラテが手放せません。二人はパリを横断してでも食べたいパンをすべて知っています。",
     bakeTitle: '自分で焼いてみよう',
     bakeText: 'クロワッサン、バゲット、マカロンの教室や、パティスリーを巡る街歩きツアーを、提携先の GetYourGuide と Viator からご紹介します。',
     affiliate: '一部はアフィリエイトリンクです。ご予約いただくと、追加費用なしで当方に少額の手数料が入ることがあります。',
