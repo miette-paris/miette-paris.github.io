@@ -96,7 +96,7 @@ const STRINGS = {
       <p>Because we do not collect or store personal data about you, we have nothing to access, correct or delete on our side. If you have a question about this policy, contact us at the address below.</p>
 
       <h2>Changes</h2>
-      <p>If the app starts handling data differently (for example with an optional premium purchase), this page will be updated before that version is released, and the date above will change.</p>
+      <p>If the app starts handling data differently, this page will be updated before that version is released, and the date above will change.</p>
 
       <h2>Contact</h2>
       <p><a class="contact"></a></p>`,
@@ -179,7 +179,7 @@ const STRINGS = {
       <p>Como no recogemos ni guardamos datos personales tuyos, no tenemos nada que consultar, corregir ni borrar por nuestra parte. Si tienes alguna pregunta sobre esta política, escríbenos a la dirección de abajo.</p>
 
       <h2>Cambios</h2>
-      <p>Si la app empieza a tratar datos de otra forma (por ejemplo, con una compra premium opcional), esta página se actualizará antes de publicar esa versión y la fecha de arriba cambiará.</p>
+      <p>Si la app empieza a tratar datos de otra forma, esta página se actualizará antes de publicar esa versión y la fecha de arriba cambiará.</p>
 
       <h2>Contacto</h2>
       <p><a class="contact"></a></p>`,
@@ -262,7 +262,7 @@ const STRINGS = {
       <p>Comme nous ne collectons ni ne conservons de données personnelles vous concernant, nous n'avons rien à consulter, corriger ou supprimer de notre côté. Si vous avez une question sur cette politique, contactez-nous à l'adresse ci-dessous.</p>
 
       <h2>Modifications</h2>
-      <p>Si l'application se met à traiter des données différemment (par exemple avec un achat premium facultatif), cette page sera mise à jour avant la sortie de cette version, et la date ci-dessus changera.</p>
+      <p>Si l'application se met à traiter des données différemment, cette page sera mise à jour avant la sortie de cette version, et la date ci-dessus changera.</p>
 
       <h2>Contact</h2>
       <p><a class="contact"></a></p>`,
@@ -345,7 +345,7 @@ const STRINGS = {
       <p>Da wir keine personenbezogenen Daten über dich erheben oder speichern, gibt es auf unserer Seite nichts, worauf wir Zugriff gewähren, was wir berichtigen oder löschen könnten. Wenn du Fragen zu dieser Erklärung hast, kontaktiere uns unter der unten stehenden Adresse.</p>
 
       <h2>Änderungen</h2>
-      <p>Falls die App beginnt, Daten anders zu verarbeiten (zum Beispiel mit einem optionalen Premium-Kauf), wird diese Seite vor der Veröffentlichung dieser Version aktualisiert, und das oben genannte Datum ändert sich.</p>
+      <p>Falls die App beginnt, Daten anders zu verarbeiten, wird diese Seite vor der Veröffentlichung dieser Version aktualisiert, und das oben genannte Datum ändert sich.</p>
 
       <h2>Kontakt</h2>
       <p><a class="contact"></a></p>`,
@@ -428,7 +428,7 @@ const STRINGS = {
       <p>Poiché non raccogliamo né conserviamo dati personali su di te, da parte nostra non c'è nulla da consultare, correggere o eliminare. Se hai domande su questa informativa, contattaci all'indirizzo qui sotto.</p>
 
       <h2>Modifiche</h2>
-      <p>Se l'app inizierà a trattare i dati in modo diverso (ad esempio con un acquisto premium facoltativo), questa pagina verrà aggiornata prima del rilascio di quella versione e la data qui sopra cambierà.</p>
+      <p>Se l'app inizierà a trattare i dati in modo diverso, questa pagina verrà aggiornata prima del rilascio di quella versione e la data qui sopra cambierà.</p>
 
       <h2>Contatti</h2>
       <p><a class="contact"></a></p>`,
@@ -511,7 +511,7 @@ const STRINGS = {
       <p>Como não coletamos nem armazenamos dados pessoais sobre você, não temos nada a acessar, corrigir ou excluir do nosso lado. Se você tiver alguma dúvida sobre esta política, entre em contato pelo endereço abaixo.</p>
 
       <h2>Alterações</h2>
-      <p>Se o app passar a tratar dados de maneira diferente (por exemplo, com uma compra premium opcional), esta página será atualizada antes do lançamento dessa versão, e a data acima será alterada.</p>
+      <p>Se o app passar a tratar dados de maneira diferente, esta página será atualizada antes do lançamento dessa versão, e a data acima será alterada.</p>
 
       <h2>Contato</h2>
       <p><a class="contact"></a></p>`,
@@ -594,7 +594,7 @@ const STRINGS = {
       <p>由于我们不收集也不存储关于你的个人数据，我们这边没有可供查阅、更正或删除的内容。如果你对本政策有疑问，请通过下方的地址联系我们。</p>
 
       <h2>变更</h2>
-      <p>如果本应用开始以不同的方式处理数据（例如推出可选的付费高级版），本页面将在该版本发布之前更新，上方的日期也会随之变更。</p>
+      <p>如果本应用开始以不同的方式处理数据，本页面将在该版本发布之前更新，上方的日期也会随之变更。</p>
 
       <h2>联系我们</h2>
       <p><a class="contact"></a></p>`,
@@ -677,7 +677,7 @@ const STRINGS = {
       <p>当方はあなたに関する個人データを収集も保存もしていないため、当方側で開示、訂正、削除すべきものはありません。このポリシーについてご質問がある場合は、下記のアドレスまでご連絡ください。</p>
 
       <h2>変更</h2>
-      <p>本アプリがデータを異なる方法で扱うようになる場合（たとえば任意のプレミアム購入を導入する場合）、そのバージョンのリリース前にこのページを更新し、上記の日付も変更します。</p>
+      <p>本アプリがデータを異なる方法で扱うようになる場合、そのバージョンのリリース前にこのページを更新し、上記の日付も変更します。</p>
 
       <h2>お問い合わせ</h2>
       <p><a class="contact"></a></p>`,
