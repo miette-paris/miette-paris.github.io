@@ -1,4 +1,4 @@
-/* Paris Croissant & Baguette — landing page. Same pastel palette and fonts as the app. */
+/* Paris Bakery Map — landing page. Same pastel palette and fonts as the app. */
 @font-face { font-family: 'Fraunces'; font-weight: 600; font-display: swap; src: url('fonts/Fraunces_600SemiBold.ttf') format('truetype'); }
 @font-face { font-family: 'Fraunces'; font-weight: 700; font-display: swap; src: url('fonts/Fraunces_700Bold.ttf') format('truetype'); }
 @font-face { font-family: 'Nunito'; font-weight: 500; font-display: swap; src: url('fonts/Nunito_500Medium.ttf') format('truetype'); }
@@ -114,5 +114,4 @@ footer a { color: inherit; }
   .features { grid-template-columns: 1fr; }
   .friends { grid-template-columns: 1fr; padding: 24px; }
   .friends .duo { max-width: 320px; margin: 0 auto; }
-  .brand span { display: none; }
 }
