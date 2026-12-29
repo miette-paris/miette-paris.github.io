@@ -1,9 +1,9 @@
 /* Paris Bakery Map — landing page. Same pastel palette and fonts as the app. */
-@font-face { font-family: 'Fraunces'; font-weight: 600; font-display: swap; src: url('fonts/Fraunces_600SemiBold.ttf') format('truetype'); }
-@font-face { font-family: 'Fraunces'; font-weight: 700; font-display: swap; src: url('fonts/Fraunces_700Bold.ttf') format('truetype'); }
-@font-face { font-family: 'Nunito'; font-weight: 500; font-display: swap; src: url('fonts/Nunito_500Medium.ttf') format('truetype'); }
-@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url('fonts/Nunito_700Bold.ttf') format('truetype'); }
-@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url('fonts/Nunito_800ExtraBold.ttf') format('truetype'); }
+@font-face { font-family: 'Fraunces'; font-weight: 600; font-display: swap; src: url('/fonts/Fraunces_600SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Fraunces'; font-weight: 700; font-display: swap; src: url('/fonts/Fraunces_700Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Nunito'; font-weight: 500; font-display: swap; src: url('/fonts/Nunito_500Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Nunito'; font-weight: 700; font-display: swap; src: url('/fonts/Nunito_700Bold.ttf') format('truetype'); }
+@font-face { font-family: 'Nunito'; font-weight: 800; font-display: swap; src: url('/fonts/Nunito_800ExtraBold.ttf') format('truetype'); }
 
 :root {
   --bg: #FFF8F1;
@@ -115,3 +115,22 @@ footer a { color: inherit; }
   .friends { grid-template-columns: 1fr; padding: 24px; }
   .friends .duo { max-width: 320px; margin: 0 auto; }
 }
+
+/* Ranking pages */
+.guide { text-decoration: none; color: inherit; display: block; }
+.guide h3 { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+.ranking { max-width: 800px; padding: 24px 0 32px; }
+.ranking section { margin-bottom: 48px; scroll-margin-top: 16px; }
+.answer { font: 600 1.35rem/1.4 var(--title); }
+.years { margin: 24px 0 40px; }
+.years .chip { background: var(--peach); color: var(--text); text-decoration: none; }
+.rank { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 16px; overflow: hidden; margin-bottom: 12px; }
+.rank th, .rank td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--border); }
+.rank th { font-weight: 800; font-size: 0.92rem; }
+.rank td:first-child { font: 700 1.1rem var(--title); width: 3.4em; }
+.rank td:nth-child(2) { font-weight: 700; }
+.rank tr:last-child td { border-bottom: 0; }
+.fact { display: grid; grid-template-columns: 96px 1fr; gap: 24px; align-items: center; background: var(--peach); border-radius: var(--radius); padding: 24px; margin-bottom: 48px; }
+.fact p { margin: 0; }
+@media (max-width: 760px) { .rank th, .rank td { padding: 10px 8px; } .fact { grid-template-columns: 64px 1fr; gap: 16px; } }
+footer .langs { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 16px; }
