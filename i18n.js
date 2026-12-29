@@ -29,7 +29,7 @@ const STRINGS = {
     statSince: 'years of awards',
     statLanguages: 'languages',
     featuresTitle: 'Made for a sweet walk through Paris',
-    featuresLead: 'No account, no ads: open the app and find where the winners bake.',
+    featuresLead: 'No account, no banners: open the app and find where the winners bake.',
     f1Title: 'A pastel map of the winners',
     f1Text: 'Every bakery from the official contests and the press picks, with directions in your favourite maps app.',
     f2Title: 'Rankings, year by year',
@@ -62,7 +62,7 @@ const STRINGS = {
     pTitle: 'Privacy policy',
     pUpdated: 'Last updated: 29 December 2026',
     pBody: `
-      <p>Paris Bakery Map ("the app") shows award-winning bakeries in Paris. It was built to work without collecting your personal data: there is no account, no advertising, no analytics and no server of ours that receives information about you.</p>
+      <p>Paris Bakery Map ("the app") shows award-winning bakeries in Paris. It was built to work without collecting your personal data: there is no account, no ad network, no analytics and no server of ours that receives information about you.</p>
 
       <h2>What stays on your phone</h2>
       <ul>
@@ -113,7 +113,7 @@ const STRINGS = {
     statSince: 'años de premios',
     statLanguages: 'idiomas',
     featuresTitle: 'Hecha para un paseo goloso por París',
-    featuresLead: 'Sin cuenta y sin anuncios: abre la app y descubre dónde hornean los ganadores.',
+    featuresLead: 'Sin cuenta y sin banners: abre la app y descubre dónde hornean los ganadores.',
     f1Title: 'Un mapa pastel de los ganadores',
     f1Text: 'Todas las panaderías de los concursos oficiales y de las selecciones de prensa, con indicaciones en tu app de mapas favorita.',
     f2Title: 'Rankings, año a año',
@@ -146,7 +146,7 @@ const STRINGS = {
     pTitle: 'Política de privacidad',
     pUpdated: 'Última actualización: 29 de diciembre de 2026',
     pBody: `
-      <p>Paris Bakery Map («la app») muestra las panaderías premiadas de París. Está hecha para funcionar sin recoger tus datos personales: no hay cuenta, ni publicidad, ni analítica, ni ningún servidor nuestro que reciba información sobre ti.</p>
+      <p>Paris Bakery Map («la app») muestra las panaderías premiadas de París. Está hecha para funcionar sin recoger tus datos personales: no hay cuenta, ni redes publicitarias, ni analítica, ni ningún servidor nuestro que reciba información sobre ti.</p>
 
       <h2>Lo que se queda en tu móvil</h2>
       <ul>
@@ -197,7 +197,7 @@ const STRINGS = {
     statSince: 'ans de palmarès',
     statLanguages: 'langues',
     featuresTitle: 'Pensée pour une balade gourmande dans Paris',
-    featuresLead: "Sans compte, sans pub : ouvrez l'appli et découvrez où cuisent les lauréats.",
+    featuresLead: "Sans compte, sans bannières publicitaires : ouvrez l'appli et découvrez où cuisent les lauréats.",
     f1Title: 'Une carte pastel des lauréats',
     f1Text: "Toutes les boulangeries des concours officiels et des sélections de la presse, avec l'itinéraire dans votre appli de cartes préférée.",
     f2Title: 'Des classements, année après année',
@@ -230,7 +230,7 @@ const STRINGS = {
     pTitle: 'Politique de confidentialité',
     pUpdated: 'Dernière mise à jour : 29 décembre 2026',
     pBody: `
-      <p>Paris Bakery Map (« l'application ») présente les boulangeries primées de Paris. Elle a été conçue pour fonctionner sans collecter vos données personnelles : il n'y a ni compte, ni publicité, ni outil d'analyse, ni serveur de notre part qui reçoive des informations sur vous.</p>
+      <p>Paris Bakery Map (« l'application ») présente les boulangeries primées de Paris. Elle a été conçue pour fonctionner sans collecter vos données personnelles : il n'y a ni compte, ni réseau publicitaire, ni outil d'analyse, ni serveur de notre part qui reçoive des informations sur vous.</p>
 
       <h2>Ce qui reste sur votre téléphone</h2>
       <ul>
@@ -281,7 +281,7 @@ const STRINGS = {
     statSince: 'Jahre Auszeichnungen',
     statLanguages: 'Sprachen',
     featuresTitle: 'Gemacht für einen süßen Spaziergang durch Paris',
-    featuresLead: 'Ohne Konto, ohne Werbung: App öffnen und entdecken, wo die Sieger backen.',
+    featuresLead: 'Ohne Konto, ohne Werbebanner: App öffnen und entdecken, wo die Sieger backen.',
     f1Title: 'Eine Pastellkarte der Gewinner',
     f1Text: 'Alle Bäckereien aus den offiziellen Wettbewerben und den Empfehlungen der Presse, mit Wegbeschreibung in deiner liebsten Karten-App.',
     f2Title: 'Ranglisten, Jahr für Jahr',
@@ -314,7 +314,7 @@ const STRINGS = {
     pTitle: 'Datenschutzerklärung',
     pUpdated: 'Zuletzt aktualisiert: 29. Dezember 2026',
     pBody: `
-      <p>Paris Bakery Map („die App“) zeigt preisgekrönte Bäckereien in Paris. Sie wurde so gebaut, dass sie ohne die Erhebung deiner personenbezogenen Daten funktioniert: Es gibt kein Konto, keine Werbung, keine Analysen und keinen Server von uns, der Informationen über dich empfängt.</p>
+      <p>Paris Bakery Map („die App“) zeigt preisgekrönte Bäckereien in Paris. Sie wurde so gebaut, dass sie ohne die Erhebung deiner personenbezogenen Daten funktioniert: Es gibt kein Konto, keine Werbenetzwerke, keine Analysen und keinen Server von uns, der Informationen über dich empfängt.</p>
 
       <h2>Was auf deinem Telefon bleibt</h2>
       <ul>
@@ -365,7 +365,7 @@ const STRINGS = {
     statSince: 'anni di premi',
     statLanguages: 'lingue',
     featuresTitle: "Pensata per una dolce passeggiata a Parigi",
-    featuresLead: "Niente account, niente pubblicità: apri l'app e scopri dove sfornano i vincitori.",
+    featuresLead: "Niente account, niente banner: apri l'app e scopri dove sfornano i vincitori.",
     f1Title: 'Una mappa pastello dei vincitori',
     f1Text: "Tutte le panetterie dei concorsi ufficiali e delle selezioni della stampa, con le indicazioni nella tua app di mappe preferita.",
     f2Title: 'Classifiche, anno per anno',
@@ -398,7 +398,7 @@ const STRINGS = {
     pTitle: 'Informativa sulla privacy',
     pUpdated: 'Ultimo aggiornamento: 29 dicembre 2026',
     pBody: `
-      <p>Paris Bakery Map («l'app») mostra le panetterie premiate di Parigi. È stata creata per funzionare senza raccogliere i tuoi dati personali: non ci sono account, pubblicità, analisi né alcun server nostro che riceva informazioni su di te.</p>
+      <p>Paris Bakery Map («l'app») mostra le panetterie premiate di Parigi. È stata creata per funzionare senza raccogliere i tuoi dati personali: non ci sono account, reti pubblicitarie, analisi né alcun server nostro che riceva informazioni su di te.</p>
 
       <h2>Cosa resta sul tuo telefono</h2>
       <ul>
@@ -449,7 +449,7 @@ const STRINGS = {
     statSince: 'anos de prêmios',
     statLanguages: 'idiomas',
     featuresTitle: 'Feito para um passeio doce por Paris',
-    featuresLead: 'Sem conta, sem anúncios: abra o app e descubra onde os vencedores assam.',
+    featuresLead: 'Sem conta, sem banners: abra o app e descubra onde os vencedores assam.',
     f1Title: 'Um mapa pastel dos vencedores',
     f1Text: 'Todas as padarias dos concursos oficiais e das seleções da imprensa, com rotas no seu app de mapas favorito.',
     f2Title: 'Rankings, ano a ano',
@@ -482,7 +482,7 @@ const STRINGS = {
     pTitle: 'Política de privacidade',
     pUpdated: 'Última atualização: 29 de dezembro de 2026',
     pBody: `
-      <p>O Paris Bakery Map ("o app") mostra padarias premiadas em Paris. Ele foi criado para funcionar sem coletar seus dados pessoais: não há conta, publicidade, análises nem qualquer servidor nosso que receba informações sobre você.</p>
+      <p>O Paris Bakery Map ("o app") mostra padarias premiadas em Paris. Ele foi criado para funcionar sem coletar seus dados pessoais: não há conta, redes de publicidade, análises nem qualquer servidor nosso que receba informações sobre você.</p>
 
       <h2>O que fica no seu celular</h2>
       <ul>
@@ -533,7 +533,7 @@ const STRINGS = {
     statSince: '年获奖记录',
     statLanguages: '种语言',
     featuresTitle: '为一次甜蜜的巴黎漫步而生',
-    featuresLead: '无需账号，没有广告：打开应用，找到冠军们烘焙的地方。',
+    featuresLead: '无需账号，无横幅广告：打开应用，找到冠军们烘焙的地方。',
     f1Title: '冠军们的粉彩地图',
     f1Text: '收录官方比赛和媒体推荐的每一家面包店，并可在你常用的地图应用中查看路线。',
     f2Title: '榜单，逐年呈现',
@@ -566,7 +566,7 @@ const STRINGS = {
     pTitle: '隐私政策',
     pUpdated: '最后更新：2026年12月29日',
     pBody: `
-      <p>Paris Bakery Map（“本应用”）展示巴黎的获奖面包店。它的设计初衷是在不收集你个人数据的情况下运行：没有账号，没有广告，没有分析，我们也没有任何接收你信息的服务器。</p>
+      <p>Paris Bakery Map（“本应用”）展示巴黎的获奖面包店。它的设计初衷是在不收集你个人数据的情况下运行：没有账号，没有广告网络，没有分析，我们也没有任何接收你信息的服务器。</p>
 
       <h2>留在你手机上的内容</h2>
       <ul>
@@ -617,7 +617,7 @@ const STRINGS = {
     statSince: '年分の受賞記録',
     statLanguages: '言語',
     featuresTitle: 'パリの甘い散歩のために',
-    featuresLead: 'アカウント不要、広告なし。アプリを開いて、受賞店の焼き立てを探しに行きましょう。',
+    featuresLead: 'アカウント不要、バナー広告なし。アプリを開いて、受賞店の焼き立てを探しに行きましょう。',
     f1Title: '受賞店のパステルマップ',
     f1Text: '公式コンテストやメディアの選出に登場するすべてのベーカリーを掲載。お好みの地図アプリで道案内もできます。',
     f2Title: '年ごとのランキング',
@@ -650,7 +650,7 @@ const STRINGS = {
     pTitle: 'プライバシーポリシー',
     pUpdated: '最終更新日：2026年12月29日',
     pBody: `
-      <p>Paris Bakery Map（以下「本アプリ」）は、パリの受賞ベーカリーを紹介します。本アプリは、あなたの個人データを収集せずに動作するように作られています。アカウントも、広告も、アナリティクスもなく、あなたに関する情報を受け取る当方のサーバーもありません。</p>
+      <p>Paris Bakery Map（以下「本アプリ」）は、パリの受賞ベーカリーを紹介します。本アプリは、あなたの個人データを収集せずに動作するように作られています。アカウントも、広告ネットワークも、アナリティクスもなく、あなたに関する情報を受け取る当方のサーバーもありません。</p>
 
       <h2>お使いのスマートフォンに残るもの</h2>
       <ul>
